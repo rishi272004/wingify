@@ -1,0 +1,22 @@
+# Ignore environment variables and secrets
+.env
+
+# Ignore database and outputs
+analysis_results.db
+outputs/
+data/
+
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# Ignore Jupyter and VSCode settings
+.ipynb_checkpoints/
+.vscode/
+
+# Ignore frontend code
+frontend/
